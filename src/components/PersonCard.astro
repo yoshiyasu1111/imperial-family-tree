@@ -1,0 +1,101 @@
+---
+interface Person {
+  id: string;
+  name: string;
+  kana?: string;
+  gender: "male" | "female";
+  ordinal?: number;
+  birth?: number;
+  death?: number;
+  reigning?: boolean;
+  reignLabel?: string;
+  tag?: { text: string; variant?: "heir" | "left" };
+  birthMother?: string;
+}
+
+interface Props {
+  person: Person;
+  solo?: boolean;
+}
+
+const { person, solo = false } = Astro.props;
+
+const dates =
+  person.birth !== undefined
+    ? `${person.birth}–${person.death !== undefined ? person.death : ""}`
+    : null;
+
+const borderTopColor = person.gender === "male" ? "border-t-indigo" : "border-t-murasaki";
+---
+
+<div
+  class:list={[
+    "person relative w-[172px] rounded-[3px] border border-t-[3px] border-[rgba(74,64,56,0.18)] bg-[linear-gradient(180deg,#faf6ec,#f3ecdb)] px-3 pb-3 pt-3.5 text-center shadow-[0_1px_0_rgba(255,255,255,0.6)_inset,0_3px_8px_rgba(36,32,32,0.06)]",
+    borderTopColor,
+    { "mt-0": solo },
+  ]}
+  id={`p-${person.id}`}
+>
+  {
+    person.reigning && (
+      <svg
+        class="crest absolute -top-[13px] left-1/2 h-[26px] w-[26px] -translate-x-1/2 bg-paper"
+        viewBox="0 0 26 26"
+        data-crest
+      />
+    )
+  }
+
+  <div
+    class:list={[
+      "font-mincho mt-0.5 text-base font-bold tracking-[0.04em]",
+      person.reigning ? "text-suou" : "text-ink",
+    ]}
+  >
+    {person.name}
+  </div>
+
+  {
+    person.ordinal !== undefined && (
+      <div class="font-mincho mt-[3px] text-[13px] font-bold tracking-[0.08em] text-suou">
+        第{person.ordinal}代
+      </div>
+    )
+  }
+
+  {person.kana && <div class="mt-0.5 text-[10px] tracking-[0.08em] text-ink-soft">{person.kana}</div>}
+
+  {
+    person.reignLabel && (
+      <span class="mt-[7px] inline-block rounded-full bg-suou px-[7px] py-0.5 text-[10px] tracking-[0.06em] text-white">
+        {person.reignLabel}
+      </span>
+    )
+  }
+
+  {
+    person.tag && (
+      <span
+        class:list={[
+          "mt-[7px] inline-block rounded-full px-[7px] py-0.5 text-[10px] tracking-[0.06em]",
+          person.tag.variant === "heir" && "bg-indigo-soft text-white",
+          person.tag.variant === "left" &&
+            "border border-[rgba(74,64,56,0.3)] text-ink-soft",
+          !person.tag.variant && "bg-ink-soft text-white",
+        ]}
+      >
+        {person.tag.text}
+      </span>
+    )
+  }
+
+  {dates && <div class="mt-[7px] text-[11px] tracking-[0.02em] text-ink-soft">{dates}</div>}
+
+  {
+    person.birthMother && (
+      <div class="mt-[6px] border-t border-dashed border-[rgba(74,64,56,0.25)] pt-[6px] text-[9.5px] italic leading-snug text-ink-soft/80">
+        {person.birthMother}
+      </div>
+    )
+  }
+</div>

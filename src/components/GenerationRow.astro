@@ -1,0 +1,37 @@
+---
+import PersonCard from "./PersonCard.astro";
+import type { Group } from "../data/tree";
+
+interface Person {
+  id: string;
+  name: string;
+  kana?: string;
+  gender: "male" | "female";
+  birth?: number;
+  death?: number;
+  reigning?: boolean;
+  reignLabel?: string;
+  tag?: { text: string; variant?: "heir" | "left" };
+}
+
+interface Props {
+  groups: Group[];
+  peopleById: Record<string, Person>;
+}
+
+const { groups, peopleById } = Astro.props;
+---
+
+<div class="gen-row relative mb-[86px] flex items-stretch last:mb-0">
+  <div class="flex flex-1 flex-wrap justify-center gap-[110px]">
+    {
+      groups.map((group) => (
+        <div class="flex items-start gap-9">
+          {group.members.map((personId) => (
+            <PersonCard person={peopleById[personId]} />
+          ))}
+        </div>
+      ))
+    }
+  </div>
+</div>

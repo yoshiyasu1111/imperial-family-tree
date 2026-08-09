@@ -1,0 +1,335 @@
+[
+  {
+    "id": "gohanazono",
+    "name": "後花園天皇",
+    "kana": "彦仁（ひこひと）",
+    "gender": "male",
+    "birth": 1419,
+    "death": 1471,
+    "reigning": true,
+    "reignLabel": "1428-1464",
+    "ordinal": 102
+  },
+  {
+    "id": "gotsuchimikado",
+    "name": "後土御門天皇",
+    "kana": "成仁（ふさひと）",
+    "gender": "male",
+    "birth": 1442,
+    "death": 1500,
+    "reigning": true,
+    "reignLabel": "1464-1500",
+    "ordinal": 103
+  },
+  {
+    "id": "gokashiwabara",
+    "name": "後柏原天皇",
+    "kana": "勝仁（かつひと）",
+    "gender": "male",
+    "birth": 1464,
+    "death": 1526,
+    "reigning": true,
+    "reignLabel": "1500-1526",
+    "ordinal": 104
+  },
+  {
+    "id": "gonara",
+    "name": "後奈良天皇",
+    "kana": "知仁（ともひと）",
+    "gender": "male",
+    "birth": 1497,
+    "death": 1557,
+    "reigning": true,
+    "reignLabel": "1526-1557",
+    "ordinal": 105
+  },
+  {
+    "id": "oogimachi",
+    "name": "正親町天皇",
+    "kana": "方仁（みちひと）",
+    "gender": "male",
+    "birth": 1517,
+    "death": 1593,
+    "reigning": true,
+    "reignLabel": "1557-1586",
+    "ordinal": 106
+  },
+  {
+    "id": "goyouzei",
+    "name": "後陽成天皇",
+    "kana": "周仁（かたひと）",
+    "gender": "male",
+    "birth": 1571,
+    "death": 1617,
+    "reigning": true,
+    "reignLabel": "1586-1611",
+    "ordinal": 107
+  },
+  {
+    "id": "gomizunoo",
+    "name": "後水尾天皇",
+    "kana": "政仁（ことひと）",
+    "gender": "male",
+    "birth": 1596,
+    "death": 1680,
+    "reigning": true,
+    "reignLabel": "1611-1629",
+    "ordinal": 108
+  },
+  {
+    "id": "meisyou",
+    "name": "明正天皇",
+    "kana": "興子（おきこ）",
+    "gender": "female",
+    "birth": 1624,
+    "death": 1696,
+    "reigning": true,
+    "reignLabel": "1629-1643",
+    "ordinal": 109
+  },
+  {
+    "id": "gokoumyou",
+    "name": "後光明天皇",
+    "kana": "紹仁（つぐひと）",
+    "gender": "male",
+    "birth": 1633,
+    "death": 1654,
+    "reigning": true,
+    "reignLabel": "1643-1654",
+    "ordinal": 110
+  },
+  {
+    "id": "gosai",
+    "name": "後西天皇",
+    "kana": "良仁（ながひと）",
+    "gender": "male",
+    "birth": 1638,
+    "death": 1685,
+    "reigning": true,
+    "reignLabel": "1655-1663",
+    "ordinal": 111
+  },
+  {
+    "id": "reigen",
+    "name": "霊元天皇",
+    "kana": "識仁（さとひと）",
+    "gender": "male",
+    "birth": 1654,
+    "death": 1732,
+    "reigning": true,
+    "reignLabel": "1663-1787",
+    "ordinal": 112
+  },
+  {
+    "id": "higashiyama",
+    "name": "東山天皇",
+    "kana": "朝仁（あさひと）",
+    "gender": "male",
+    "birth": 1675,
+    "death": 1710,
+    "reigning": true,
+    "reignLabel": "1687-1709",
+    "ordinal": 113
+  },
+  {
+    "id": "nakamikado",
+    "name": "中御門天皇",
+    "kana": "慶仁（やすひと）",
+    "gender": "male",
+    "birth": 1702,
+    "death": 1737,
+    "reigning": true,
+    "reignLabel": "1709-1735",
+    "ordinal": 114
+  },
+  {
+    "id": "sakuramachi",
+    "name": "桜町天皇",
+    "kana": "昭仁（てるひと）",
+    "gender": "male",
+    "birth": 1720,
+    "death": 1750,
+    "reigning": true,
+    "reignLabel": "1735-1747",
+    "ordinal": 115
+  },
+  {
+    "id": "momozono",
+    "name": "桃園天皇",
+    "kana": "遐仁（とおひと）",
+    "gender": "male",
+    "birth": 1741,
+    "death": 1762,
+    "reigning": true,
+    "reignLabel": "1747-1762",
+    "ordinal": 116
+  },
+  {
+    "id": "gosakuramachi",
+    "name": "後桜町天皇",
+    "kana": "智子（としこ）",
+    "gender": "female",
+    "birth": 1740,
+    "death": 1813,
+    "reigning": true,
+    "reignLabel": "1762-1771",
+    "ordinal": 117
+  },
+  {
+    "id": "gomomozono",
+    "name": "後桃園天皇",
+    "kana": "英仁（ひでひと）",
+    "gender": "male",
+    "birth": 1758,
+    "death": 1779,
+    "reigning": true,
+    "reignLabel": "1771-1779",
+    "ordinal": 118
+  },
+  {
+    "id": "naohito-shinnou",
+    "name": "閑院宮直仁親王",
+    "gender": "male",
+    "birth": 1704,
+    "death": 1753
+  },
+  {
+    "id": "sukehito-shinnou",
+    "name": "閑院宮典仁親王",
+    "gender": "male",
+    "birth": 1733,
+    "death": 1794
+  },
+  {
+    "id": "koukaku",
+    "name": "光格天皇",
+    "kana": "兼仁（ともひと）",
+    "gender": "male",
+    "birth": 1771,
+    "death": 1840,
+    "reigning": true,
+    "reignLabel": "1780-1817",
+    "ordinal": 119
+  },
+  {
+    "id": "ninkou",
+    "name": "仁孝天皇",
+    "kana": "恵仁",
+    "gender": "male",
+    "birth": 1800,
+    "death": 1846,
+    "reigning": true,
+    "reignLabel": "在位 1817-1846",
+    "ordinal": 120
+  },
+  {
+    "id": "komei",
+    "name": "孝明天皇",
+    "kana": "統仁",
+    "gender": "male",
+    "birth": 1831,
+    "death": 1867,
+    "reigning": true,
+    "reignLabel": "在位 1846–1867",
+    "ordinal": 121
+  },
+  {
+    "id": "meiji",
+    "name": "明治天皇",
+    "kana": "睦仁",
+    "gender": "male",
+    "birth": 1852,
+    "death": 1912,
+    "reigning": true,
+    "reignLabel": "在位 1867–1912",
+    "ordinal": 122,
+    "birthMother": "実母：中山慶子（権典侍）"
+  },
+  {
+    "id": "taisho",
+    "name": "大正天皇",
+    "kana": "嘉仁",
+    "gender": "male",
+    "birth": 1879,
+    "death": 1926,
+    "reigning": true,
+    "reignLabel": "在位 1912–1926",
+    "ordinal": 123
+  },
+  {
+    "id": "showa",
+    "name": "昭和天皇",
+    "kana": "裕仁",
+    "gender": "male",
+    "birth": 1901,
+    "death": 1989,
+    "reigning": true,
+    "reignLabel": "在位 1926–1989",
+    "ordinal": 124
+  },
+  {
+    "id": "akihito",
+    "name": "上皇 明仁",
+    "kana": "2019年退位",
+    "gender": "male",
+    "birth": 1933,
+    "reigning": true,
+    "reignLabel": "在位 1989–2019",
+    "ordinal": 125
+  },
+  {
+    "id": "naruhito",
+    "name": "今上天皇 徳仁",
+    "gender": "male",
+    "birth": 1960,
+    "reigning": true,
+    "reignLabel": "在位 2019–",
+    "ordinal": 126
+  },
+  {
+    "id": "fumihito",
+    "name": "秋篠宮 文仁親王",
+    "kana": "今上陛下の弟",
+    "gender": "male",
+    "birth": 1965,
+    "tag": {
+      "text": "皇嗣・継承順位1位",
+      "variant": "heir"
+    }
+  },
+  {
+    "id": "aiko",
+    "name": "敬宮 愛子内親王",
+    "kana": "徳仁長女",
+    "gender": "female",
+    "birth": 2001
+  },
+  {
+    "id": "mako",
+    "name": "小室 眞子",
+    "kana": "文仁長女",
+    "gender": "female",
+    "tag": {
+      "text": "2021年皇籍離脱",
+      "variant": "left"
+    }
+  },
+  {
+    "id": "kako",
+    "name": "佳子内親王",
+    "kana": "文仁次女",
+    "gender": "female",
+    "birth": 1994
+  },
+  {
+    "id": "hisahito",
+    "name": "悠仁親王",
+    "kana": "文仁長男",
+    "gender": "male",
+    "birth": 2006,
+    "tag": {
+      "text": "継承順位2位",
+      "variant": "heir"
+    }
+  }
+]

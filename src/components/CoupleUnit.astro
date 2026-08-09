@@ -1,0 +1,30 @@
+---
+import PersonCard from "./PersonCard.astro";
+
+interface Person {
+  id: string;
+  name: string;
+  kana?: string;
+  gender: "male" | "female";
+  birth?: number;
+  death?: number;
+  reigning?: boolean;
+  reignLabel?: string;
+  tag?: { text: string; variant?: "heir" | "left" };
+}
+
+interface Props {
+  id: string;
+  members: [Person, Person];
+}
+
+const { id, members } = Astro.props;
+---
+
+<div class="couple flex items-center" id={id}>
+  <PersonCard person={members[0]} />
+  <div class="relative -top-0.5 flex w-[34px] items-center justify-center text-[15px] text-gold">
+    ⚭
+  </div>
+  <PersonCard person={members[1]} />
+</div>

@@ -1,17 +1,64 @@
 ---
+import { getCollection } from "astro:content";
+import "../styles/global.css";
+import GenerationRow from "../components/GenerationRow.astro";
+import FamilyTreeConnectors from "../components/FamilyTreeConnectors.astro";
+import { generations, links } from "../data/tree";
 
+const peopleEntries = await getCollection("people");
+const peopleById = Object.fromEntries(
+  peopleEntries.map((entry) => [entry.id, { id: entry.id, ...entry.data }])
+);
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>皇室系図｜明治天皇から今上陛下まで</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Noto+Sans+JP:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="mx-auto max-w-[1180px] px-6 pb-24 pt-14">
+      <header class="relative mb-16 text-center">
+        <div class="mb-3.5 text-[12px] font-semibold tracking-[0.4em] text-suou">
+          系図 · GENEALOGY
+        </div>
+        <h1 class="font-mincho mb-3 text-[clamp(28px,5vw,44px)] font-bold tracking-[0.06em] text-ink">
+          皇室系図
+        </h1>
+        <p class="mx-auto max-w-[560px] text-[13.5px] leading-[1.9] tracking-[0.02em] text-ink-soft">
+          明治天皇から今上陛下まで、直系五代のつながりを辿る。<br />
+          金の印は在位（在位中）を示す。
+        </p>
+        <div class="title-rule relative mx-auto mt-[22px] h-0.5 w-16 bg-gold"></div>
+      </header>
+
+      <div class="relative py-2">
+        <FamilyTreeConnectors links={links} />
+
+        <div id="chart">
+          {
+            generations.map((row) => (
+              <GenerationRow groups={row.groups} peopleById={peopleById} />
+            ))
+          }
+        </div>
+      </div>
+
+      <footer class="mx-auto mt-20 max-w-[640px] border-t border-[rgba(74,64,56,0.2)] pt-5 text-[11.5px] leading-[2] text-ink-soft">
+        <b class="font-semibold text-ink">凡例</b>
+         金の帯付きの札＝在位した天皇。藍の上罫＝男性、紫の上罫＝女性。線は親子関係を示す。<br
+        />
+        <b class="font-semibold text-ink">範囲</b>
+         このプロトタイプは孝明天皇から今上陛下までの直系と、皇位継承順位に関わる秋篠宮家の子女までを対象にした構成。
+      </footer>
+    </div>
+  </body>
 </html>

@@ -1,0 +1,139 @@
+---
+import type { links as LinksType } from "../data/tree";
+
+interface Props {
+  links: typeof LinksType;
+}
+
+const { links } = Astro.props;
+---
+
+<svg
+  id="connectors"
+  class="pointer-events-none absolute inset-0 h-full w-full overflow-visible"
+  xmlns="http://www.w3.org/2000/svg"
+></svg>
+
+<script define:vars={{ links }}>
+  function init() {
+    // ---- 家紋を描画 ----
+    function drawCrest(svg) {
+      const ns = "http://www.w3.org/2000/svg";
+      const cx = 13,
+        cy = 13,
+        rOuter = 11,
+        rInner = 4.2;
+      const petals = 12;
+      for (let i = 0; i < petals; i++) {
+        const a = ((Math.PI * 2) / petals) * i - Math.PI / 2;
+        const x = cx + Math.cos(a) * rOuter;
+        const y = cy + Math.sin(a) * rOuter;
+        const el = document.createElementNS(ns, "circle");
+        el.setAttribute("cx", x.toFixed(2));
+        el.setAttribute("cy", y.toFixed(2));
+        el.setAttribute("r", 3.1);
+        el.setAttribute("fill", "none");
+        el.setAttribute("stroke", "#b6893c");
+        el.setAttribute("stroke-width", "1.1");
+        svg.appendChild(el);
+      }
+      const center = document.createElementNS(ns, "circle");
+      center.setAttribute("cx", cx);
+      center.setAttribute("cy", cy);
+      center.setAttribute("r", rInner);
+      center.setAttribute("fill", "#f1ead9");
+      center.setAttribute("stroke", "#7c2d3a");
+      center.setAttribute("stroke-width", "1.3");
+      svg.appendChild(center);
+    }
+    document.querySelectorAll(".person .crest").forEach(drawCrest);
+
+    // ---- 接続線の描画 ----
+    const svg = document.getElementById("connectors");
+    const chart = document.getElementById("chart");
+    if (!svg || !chart) return;
+
+    function rectRel(el) {
+      const r = el.getBoundingClientRect();
+      const c = chart.getBoundingClientRect();
+      return {
+        top: r.top - c.top,
+        bottom: r.bottom - c.top,
+        cx: r.left - c.left + r.width / 2,
+      };
+    }
+
+    function draw() {
+      svg.innerHTML = "";
+      svg.setAttribute("width", chart.offsetWidth);
+      svg.setAttribute("height", chart.offsetHeight);
+      svg.setAttribute(
+        "viewBox",
+        "0 0 " + chart.offsetWidth + " " + chart.offsetHeight
+      );
+
+      const ns = "http://www.w3.org/2000/svg";
+
+      function addPath(d) {
+        const el = document.createElementNS(ns, "path");
+        el.setAttribute("d", d);
+        el.setAttribute("stroke", "#4a4038");
+        el.setAttribute("stroke-width", "1.4");
+        el.setAttribute("fill", "none");
+        el.setAttribute("stroke-linecap", "round");
+        el.setAttribute("opacity", "0.75");
+        svg.appendChild(el);
+      }
+
+      links.forEach(function (link) {
+        // link.parent は "p-xxx" というカード自体のIDになっている
+        const parentEl = document.getElementById(link.parent);
+        if (!parentEl) return;
+        const p = rectRel(parentEl);
+        const childRects = link.children
+          .map(function (id) {
+            return document.getElementById(id);
+          })
+          .filter(Boolean)
+          .map(rectRel);
+        if (childRects.length === 0) return;
+
+        const drop = 26;
+        const busY = p.bottom + drop;
+        const startX = p.cx;
+        const startY = p.bottom;
+
+        addPath("M " + startX + " " + startY + " L " + startX + " " + busY);
+
+        const xs = childRects.map(function (c) {
+          return c.cx;
+        });
+        const minX = Math.min.apply(null, xs.concat([startX]));
+        const maxX = Math.max.apply(null, xs.concat([startX]));
+
+        addPath("M " + minX + " " + busY + " L " + maxX + " " + busY);
+
+        childRects.forEach(function (c) {
+          addPath("M " + c.cx + " " + busY + " L " + c.cx + " " + c.top);
+        });
+      });
+    }
+
+    function redraw() {
+      requestAnimationFrame(draw);
+    }
+
+    window.addEventListener("resize", redraw);
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(redraw);
+    }
+    window.addEventListener("load", redraw);
+    redraw();
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
+</script>

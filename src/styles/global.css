@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #f1ead9;
+  --color-paper-deep: #e6dcc4;
+  --color-ink: #242024;
+  --color-ink-soft: #6b6156;
+  --color-indigo: #2b3f5f;
+  --color-indigo-soft: #3c5478;
+  --color-suou: #7c2d3a;
+  --color-gold: #b6893c;
+  --color-murasaki: #6b4f63;
+  --color-murasaki-soft: #84647a;
+  --color-line: #4a4038;
+
+  --font-mincho: "Shippori Mincho", serif;
+  --font-sans: "Noto Sans JP", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply m-0 bg-paper text-ink font-sans antialiased;
+    background-image:
+      radial-gradient(ellipse at 20% -10%, rgb(182 137 60 / 0.08), transparent 55%),
+      radial-gradient(ellipse at 100% 0%, rgb(124 45 58 / 0.06), transparent 45%);
+  }
+
+  /* 和紙の質感 */
+  body::before {
+    content: "";
+    @apply pointer-events-none fixed inset-0 opacity-50;
+    background-image: repeating-linear-gradient(
+      0deg,
+      rgb(74 64 56 / 0.025) 0px,
+      rgb(74 64 56 / 0.025) 1px,
+      transparent 1px,
+      transparent 3px
+    );
+  }
+}
+
+@layer components {
+  /* タイトル下の飾り罫、両端に小さな点 */
+  .title-rule::before,
+  .title-rule::after {
+    content: "";
+    @apply absolute top-1/2 h-1 w-1 -translate-y-1/2 rounded-full bg-suou;
+  }
+  .title-rule::before {
+    left: -14px;
+  }
+  .title-rule::after {
+    right: -14px;
+  }
+}
