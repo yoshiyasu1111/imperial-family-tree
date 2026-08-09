@@ -1,5 +1,440 @@
 [
   {
+    "id": "shirakawa",
+    "name": "白河天皇",
+    "kana": "貞仁（さだひと）",
+    "gender": "male",
+    "birth": 1053,
+    "death": 1129,
+    "reigning": true,
+    "reignLabel": "1073-1087",
+    "ordinal": 72
+  },
+  {
+    "id": "horikawa",
+    "name": "堀河天皇",
+    "kana": "善仁（たるひと）",
+    "gender": "male",
+    "birth": 1079,
+    "death": 1107,
+    "reigning": true,
+    "reignLabel": "1087-1107",
+    "ordinal": 73
+  },
+  {
+    "id": "toba",
+    "name": "鳥羽天皇",
+    "kana": "宗仁（むねひと）",
+    "gender": "male",
+    "birth": 1103,
+    "death": 1156,
+    "reigning": true,
+    "reignLabel": "1107-1123",
+    "ordinal": 74
+  },
+  {
+    "id": "sutoku",
+    "name": "崇徳天皇",
+    "kana": "顕仁（あきひと)",
+    "gender": "male",
+    "birth": 1119,
+    "death": 1164,
+    "reigning": true,
+    "reignLabel": "1123-1142",
+    "ordinal": 75
+  },
+  {
+    "id": "konoe",
+    "name": "近衛天皇",
+    "kana": "躰仁（なりひと）",
+    "gender": "male",
+    "birth": 1139,
+    "death": 1155,
+    "reigning": true,
+    "reignLabel": "1142-1155",
+    "ordinal": 76
+  },
+  {
+    "id": "goshirakawa",
+    "name": "後白河天皇",
+    "kana": "雅仁（まさひと）",
+    "gender": "male",
+    "birth": 1127,
+    "death": 1192,
+    "reigning": true,
+    "reignLabel": "1155-1158",
+    "ordinal": 77
+  },
+  {
+    "id": "nijou",
+    "name": "二条天皇",
+    "kana": "守仁（もりひと）",
+    "gender": "male",
+    "birth": 1143,
+    "death": 1165,
+    "reigning": true,
+    "reignLabel": "1158-1165",
+    "ordinal": 78
+  },
+  {
+    "id": "rokujou",
+    "name": "六条天皇",
+    "kana": "順仁（のぶひと）",
+    "gender": "male",
+    "birth": 1164,
+    "death": 1176,
+    "reigning": true,
+    "reignLabel": "1165-1168",
+    "ordinal": 79
+  },
+  {
+    "id": "takakura",
+    "name": "高倉天皇",
+    "kana": "憲仁（のりひと）",
+    "gender": "male",
+    "birth": 1161,
+    "death": 1181,
+    "reigning": true,
+    "reignLabel": "1168-1180",
+    "ordinal": 80
+  },
+  {
+    "id": "antoku",
+    "name": "安徳天皇",
+    "kana": "言仁（ときひと）",
+    "gender": "male",
+    "birth": 1178,
+    "death": 1185,
+    "reigning": true,
+    "reignLabel": "1180-1185",
+    "ordinal": 81
+  },
+  {
+    "id": "morisada",
+    "name": "守貞親王",
+    "kana": "（もりさだ しんのう）",
+    "gender": "male",
+    "birth": 1179
+  },
+  {
+    "id": "gotoba",
+    "name": "後鳥羽天皇",
+    "kana": "尊成（たかひら・たかなり）",
+    "gender": "male",
+    "birth": 1180,
+    "death": 1239,
+    "reigning": true,
+    "reignLabel": "1183-1198",
+    "ordinal": 82
+  },
+  {
+    "id": "tsuchimikado",
+    "name": "土御門天皇",
+    "kana": "為仁（ためひと）",
+    "gender": "male",
+    "birth": 1195,
+    "death": 1231,
+    "reigning": true,
+    "reignLabel": "1198-1210",
+    "ordinal": 83
+  },
+  {
+    "id": "juntoku",
+    "name": "順徳天皇",
+    "kana": "守成（もりなり）",
+    "gender": "male",
+    "birth": 1197,
+    "death": 1242,
+    "reigning": true,
+    "reignLabel": "1210-1221",
+    "ordinal": 84
+  },
+  {
+    "id": "chukyou",
+    "name": "仲恭天皇",
+    "kana": "懐成（かねなり）",
+    "gender": "male",
+    "birth": 1218,
+    "death": 1234,
+    "reigning": true,
+    "reignLabel": "1221-1221",
+    "ordinal": 85
+  },
+  {
+    "id": "gohorikawa",
+    "name": "後堀河天皇",
+    "kana": "茂仁（とよひと）",
+    "gender": "male",
+    "birth": 1212,
+    "death": 1234,
+    "reigning": true,
+    "reignLabel": "1221-1232",
+    "ordinal": 86
+  },
+  {
+    "id": "shijou",
+    "name": "四条天皇",
+    "kana": "秀仁（みつひと）",
+    "gender": "male",
+    "birth": 1231,
+    "death": 1242,
+    "reigning": true,
+    "reignLabel": "1232-1242",
+    "ordinal": 87
+  },
+  {
+    "id": "gosaga",
+    "name": "後嵯峨天皇",
+    "kana": "邦仁（くにひと）",
+    "gender": "male",
+    "birth": 1220,
+    "death": 1272,
+    "reigning": true,
+    "reignLabel": "1242-1246",
+    "ordinal": 88
+  },
+  {
+    "id": "gofukakusa",
+    "name": "後深草天皇",
+    "kana": "久仁（ひさひと）",
+    "gender": "male",
+    "birth": 1243,
+    "death": 1304,
+    "reigning": true,
+    "reignLabel": "1246-1260",
+    "ordinal": 89
+  },
+  {
+    "id": "kameyama",
+    "name": "亀山天皇",
+    "kana": "恒仁（つねひと）",
+    "gender": "male",
+    "birth": 1249,
+    "death": 1305,
+    "reigning": true,
+    "reignLabel": "1260-1274",
+    "ordinal": 90
+  },
+  {
+    "id": "gouda",
+    "name": "後宇多天皇",
+    "kana": "世仁（よひと）",
+    "gender": "male",
+    "birth": 1267,
+    "death": 1324,
+    "reigning": true,
+    "reignLabel": "1274-1287",
+    "ordinal": 91
+  },
+  {
+    "id": "gonijou",
+    "name": "後二条天皇",
+    "kana": "邦治（くにはる）",
+    "gender": "male",
+    "birth": 1285,
+    "death": 1308,
+    "reigning": true,
+    "reignLabel": "1301-1308",
+    "ordinal": 94
+  },
+  {
+    "id": "godaigo",
+    "name": "後醍醐天皇",
+    "kana": "尊治（たかはる）",
+    "gender": "male",
+    "birth": 1288,
+    "death": 1339,
+    "reigning": true,
+    "reignLabel": "1318-1339",
+    "ordinal": 96,
+    "tag": {
+      "text": "南朝第1代"
+    }
+  },
+  {
+    "id": "gomurakami",
+    "name": "後村上天皇",
+    "kana": "憲良（のりよし／のりなが）",
+    "gender": "male",
+    "birth": 1328,
+    "death": 1368,
+    "reigning": true,
+    "reignLabel": "1339-1368",
+    "ordinal": 97,
+    "tag": {
+      "text": "南朝第2代"
+    }
+  },
+  {
+    "id": "choukei",
+    "name": "長慶天皇",
+    "kana": "寛成（ゆたなり）",
+    "gender": "male",
+    "birth": 1343,
+    "death": 1394,
+    "reigning": true,
+    "reignLabel": "1368-1383",
+    "ordinal": 98,
+    "tag": {
+      "text": "南朝第3代"
+    }
+  },
+  {
+    "id": "gokameyama",
+    "name": "後亀山天皇",
+    "kana": "熙成（ひろなり）",
+    "gender": "male",
+    "birth": 1350,
+    "death": 1424,
+    "reigning": true,
+    "reignLabel": "1383-1392",
+    "ordinal": 99,
+    "tag": {
+      "text": "南朝第4代"
+    }
+  },
+  {
+    "id": "tsuneatsu",
+    "name": "小倉宮 恒敦",
+    "kana": "おぐらのみや つねあつ",
+    "gender": "male",
+    "birth": 0
+  },
+  {
+    "id": "fushimi",
+    "name": "伏見天皇",
+    "kana": "熙仁（ひろひと）",
+    "gender": "male",
+    "birth": 1265,
+    "death": 1317,
+    "reigning": true,
+    "reignLabel": "1287-1298",
+    "ordinal": 92
+  },
+  {
+    "id": "gofushimi",
+    "name": "後伏見天皇",
+    "kana": "胤仁（たねひと）",
+    "gender": "male",
+    "birth": 1288,
+    "death": 1336,
+    "reigning": true,
+    "reignLabel": "1298-1301",
+    "ordinal": 93
+  },
+  {
+    "id": "hanazono",
+    "name": "花園天皇",
+    "kana": "富仁（とみひと）",
+    "gender": "male",
+    "birth": 1297,
+    "death": 1348,
+    "reigning": true,
+    "reignLabel": "1308-1318",
+    "ordinal": 95
+  },
+  {
+    "id": "kougon",
+    "name": "光厳天皇",
+    "kana": "量仁（かずひと）",
+    "gender": "male",
+    "birth": 1313,
+    "death": 1364,
+    "reignLabel": "1331-1333",
+    "tag": {
+      "text": "北朝第1代"
+    }
+  },
+  {
+    "id": "koumyou",
+    "name": "光明天皇",
+    "kana": "豊仁（ゆたひと）",
+    "gender": "male",
+    "birth": 1322,
+    "death": 1380,
+    "reignLabel": "1336-1348",
+    "tag": {
+      "text": "北朝第2代"
+    }
+  },
+  {
+    "id": "sukou",
+    "name": "崇光天皇",
+    "kana": "興仁（おきひと）",
+    "gender": "male",
+    "birth": 1334,
+    "death": 1398,
+    "reignLabel": "1348-1351",
+    "tag": {
+      "text": "北朝第3代"
+    }
+  },
+  {
+    "id": "gokougon",
+    "name": "後光厳天皇",
+    "kana": "弥仁（いやひと）",
+    "gender": "male",
+    "birth": 1338,
+    "death": 1374,
+    "reignLabel": "1352-1371",
+    "tag": {
+      "text": "北朝第4代"
+    }
+  },
+  {
+    "id": "goenyu",
+    "name": "後円融天皇",
+    "kana": "緒仁（おひと）",
+    "gender": "male",
+    "birth": 1359,
+    "death": 1393,
+    "reignLabel": "1371-1382",
+    "tag": {
+      "text": "北朝第5代"
+    }
+  },
+  {
+    "id": "gokomatsu",
+    "name": "後小松天皇",
+    "kana": "幹仁（もとひと）",
+    "gender": "male",
+    "birth": 1377,
+    "death": 1433,
+    "reigning": true,
+    "ordinal": 100,
+    "reignLabel": "1382-1412",
+    "tag": {
+      "text": "北朝第6代"
+    }
+  },
+  {
+    "id": "shoukou",
+    "name": "称光天皇",
+    "kana": "実仁（みひと）",
+    "gender": "male",
+    "birth": 1401,
+    "death": 1428,
+    "reigning": true,
+    "ordinal": 101,
+    "reignLabel": "1412-1428"
+  },
+  {
+    "id": "yoshihito",
+    "name": "伏見宮 栄仁親王",
+    "kana": "（ふしみのみや よしひとしんのう)",
+    "gender": "male",
+    "birth": 1351,
+    "death": 1416
+  },
+  {
+    "id": "sadahusa",
+    "name": "伏見宮 貞成親王",
+    "kana": "（ふしみのみや さだふさしんのう)",
+    "gender": "male",
+    "birth": 1372,
+    "death": 1456
+  },
+  {
     "id": "gohanazono",
     "name": "後花園天皇",
     "kana": "彦仁（ひこひと）",

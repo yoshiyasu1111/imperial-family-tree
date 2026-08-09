@@ -9,7 +9,87 @@ export interface GenerationRow {
 
 export const generations: GenerationRow[] = [
   {
-    groups: [{ type: "group", members: ["gohanazono"] }],
+    groups: [{ type: "group", members: ["shirakawa"] }],
+  },
+  {
+    groups: [{ type: "group", members: ["horikawa"] }],
+  },
+  {
+    groups: [{ type: "group", members: ["toba"] }],
+  },
+  {
+    groups: [
+      { type: "group", members: ["sutoku"] },
+      { type: "group", members: ["goshirakawa"] },
+      { type: "group", members: ["konoe"] }
+    ],
+  },
+  {
+    groups: [
+      { type: "group", members: ["nijou"] },
+      { type: "group", members: ["takakura"] }
+    ],
+  },
+  {
+    groups: [
+      { type: "group", members: ["rokujou"] },
+      { type: "group", members: ["morisada", "antoku", "gotoba"] }
+    ],
+  },
+  {
+    groups: [
+      { type: "group", members: ["gohorikawa"] },
+      { type: "group", members: ["tsuchimikado", "juntoku"] }
+    ],
+  },
+  {
+    groups: [
+      { type: "group", members: ["shijou"] },
+      { type: "group", members: ["gosaga"] },
+      { type: "group", members: ["chukyou"] }
+    ],
+  },
+  {
+    groups: [
+      { type: "group", members: ["gofukakusa"] },
+      { type: "group", members: ["kameyama"] }
+    ],
+  },
+  {
+    groups: [
+      { type: "group", members: ["fushimi"] },
+      { type: "group", members: ["gouda"] }
+    ],
+  },
+  {
+    groups: [
+      { type: "group", members: ["gofushimi", "hanazono"] },
+      { type: "group", members: ["gonijou", "godaigo"] }
+    ],
+  },
+  {
+    groups: [
+      { type: "group", members: ["kougon", "koumyou"] },
+      { type: "group", members: ["gomurakami"] },
+    ],
+  },
+  {
+    groups: [
+      { type: "group", members: ["sukou", "gokougon"] },
+      { type: "group", members: ["choukei", "gokameyama"] }
+    ],
+  },
+  {
+    groups: [
+      { type: "group", members: ["yoshihito", "goenyu"] },
+      { type: "group", members: ["tsuneatsu"] }
+    ],
+  },
+  {
+    groups: [{ type: "group", members: ["sadahusa", "gokomatsu"] }],
+  },
+  {
+    groups: [{ type: "group", members: ["gohanazono", "shoukou"] }],
   },
   {
     groups: [{ type: "group", members: ["gotsuchimikado"] }],
@@ -92,6 +172,33 @@ export const generations: GenerationRow[] = [
 
 // 親のID（天皇個人）から子のカードへ線を引く
 export const links: { parent: string; children: string[] }[] = [
+  { parent: "p-shirakawa", children: ["p-horikawa"] },
+  { parent: "p-horikawa", children: ["p-toba"] },
+  { parent: "p-toba", children: ["p-goshirakawa", "p-sutoku", "p-konoe"] },
+  { parent: "p-goshirakawa", children: ["p-takakura", "p-nijou"] },
+  { parent: "p-nijou", children: ["p-rokujou"] },
+  { parent: "p-takakura", children: ["p-antoku", "p-morisada", "p-gotoba"] },
+  { parent: "p-gotoba", children: ["p-tsuchimikado", "p-juntoku"] },
+  { parent: "p-juntoku", children: ["p-chukyou"] },
+  { parent: "p-tsuchimikado", children: ["p-gosaga"] },
+  { parent: "p-morisada", children: ["p-gohorikawa"] },
+  { parent: "p-gohorikawa", children: ["p-shijou"] },
+  { parent: "p-gosaga", children: ["p-gofukakusa", "p-kameyama"] },
+  { parent: "p-kameyama", children: ["p-gouda"] },
+  { parent: "p-gouda", children: ["p-gonijou", "p-godaigo"] },
+  { parent: "p-godaigo", children: ["p-gomurakami"] },
+  { parent: "p-gomurakami", children: ["p-choukei", "p-gokameyama"] },
+  { parent: "p-gokameyama", children: ["p-tsuneatsu"] },
+  { parent: "p-gofukakusa", children: ["p-fushimi"] },
+  { parent: "p-fushimi", children: ["p-gofushimi", "p-hanazono"] },
+  { parent: "p-gofushimi", children: ["p-kougon", "p-koumyou"] },
+  { parent: "p-kougon", children: ["p-sukou", "p-gokougon"] },
+  { parent: "p-gokomatsu", children: ["p-shoukou"] },
+  { parent: "p-goenyu", children: ["p-gokomatsu"] },
+  { parent: "p-gokougon", children: ["p-goenyu"] },
+  { parent: "p-sukou", children: ["p-yoshihito"] },
+  { parent: "p-yoshihito", children: ["p-sadahusa"] },
+  { parent: "p-sadahusa", children: ["p-gohanazono"] },
   { parent: "p-gohanazono", children: ["p-gotsuchimikado"] },
   { parent: "p-gotsuchimikado", children: ["p-gokashiwabara"] },
   { parent: "p-gokashiwabara", children: ["p-gonara"] },
