@@ -1,5 +1,307 @@
 [
   {
+    "id": "jinmu",
+    "name": "神武天皇",
+    "gender": "male",
+    "birth": 0,
+    "death": 0,
+    "reigning": true,
+    "reignLabel": "0-0",
+    "ordinal": 1
+  },
+  {
+    "id": "suizei",
+    "name": "綏靖天皇",
+    "gender": "male",
+    "birth": 0,
+    "death": 0,
+    "reigning": true,
+    "reignLabel": "0-0",
+    "ordinal": 2
+  },
+  {
+    "id": "suizei",
+    "name": "綏靖天皇",
+    "gender": "male",
+    "birth": 0,
+    "death": 0,
+    "reigning": true,
+    "reignLabel": "0-0",
+    "ordinal": 2
+  },
+  {
+    "id": "annei",
+    "name": "安寧天皇",
+    "gender": "male",
+    "birth": 0,
+    "death": 0,
+    "reigning": true,
+    "reignLabel": "0-0",
+    "ordinal": 3
+  },
+  {
+    "id": "itoku",
+    "name": "懿徳天皇",
+    "gender": "male",
+    "birth": 0,
+    "death": 0,
+    "reigning": true,
+    "reignLabel": "0-0",
+    "ordinal": 4
+  },
+  {
+    "id": "kousyou",
+    "name": "孝昭天皇",
+    "gender": "male",
+    "birth": 0,
+    "death": 0,
+    "reigning": true,
+    "reignLabel": "0-0",
+    "ordinal": 5
+  },
+  {
+    "id": "kouan",
+    "name": "孝安天皇",
+    "gender": "male",
+    "birth": 0,
+    "death": 0,
+    "reigning": true,
+    "reignLabel": "0-0",
+    "ordinal": 6
+  },
+  {
+    "id": "kourei",
+    "name": "孝霊天皇",
+    "gender": "male",
+    "birth": 0,
+    "death": 0,
+    "reigning": true,
+    "reignLabel": "0-0",
+    "ordinal": 7
+  },
+  {
+    "id": "kougen",
+    "name": "孝元天皇",
+    "gender": "male",
+    "birth": 0,
+    "death": 0,
+    "reigning": true,
+    "reignLabel": "0-0",
+    "ordinal": 8
+  },
+  {
+    "id": "kaika",
+    "name": "開化天皇",
+    "gender": "male",
+    "birth": 0,
+    "death": 0,
+    "reigning": true,
+    "reignLabel": "0-0",
+    "ordinal": 9
+  },
+  {
+    "id": "sujin",
+    "name": "崇神天皇",
+    "gender": "male",
+    "birth": 0,
+    "death": 0,
+    "reigning": true,
+    "reignLabel": "0-0",
+    "ordinal": 10
+  },
+  {
+    "id": "suinin",
+    "name": "垂仁天皇",
+    "gender": "male",
+    "birth": 0,
+    "death": 0,
+    "reigning": true,
+    "reignLabel": "0-0",
+    "ordinal": 11
+  },
+  {
+    "id": "keikou",
+    "name": "景行天皇",
+    "gender": "male",
+    "birth": 0,
+    "death": 0,
+    "reigning": true,
+    "reignLabel": "0-0",
+    "ordinal": 12
+  },
+  {
+    "id": "yamatotakeru",
+    "name": "日本武尊",
+    "kana": "やまとたけるのみこと",
+    "gender": "male",
+    "birth": 0
+  },
+  {
+    "id": "seimu",
+    "name": "成務天皇",
+    "gender": "male",
+    "birth": 0,
+    "death": 0,
+    "reigning": true,
+    "reignLabel": "0-0",
+    "ordinal": 13
+  },
+  {
+    "id": "chuai",
+    "name": "仲哀天皇",
+    "gender": "male",
+    "birth": 0,
+    "death": 0,
+    "reigning": true,
+    "reignLabel": "0-0",
+    "ordinal": 14
+  },
+  {
+    "id": "oujin",
+    "name": "応神天皇",
+    "gender": "male",
+    "birth": 0,
+    "death": 0,
+    "reigning": true,
+    "reignLabel": "390-430",
+    "ordinal": 15
+  },
+  {
+    "id": "nintoku",
+    "name": "仁徳天皇",
+    "gender": "male",
+    "birth": 0,
+    "death": 0,
+    "reigning": true,
+    "reignLabel": "394-427",
+    "ordinal": 16
+  },
+  {
+    "id": "richu",
+    "name": "履中天皇",
+    "gender": "male",
+    "birth": 0,
+    "death": 0,
+    "reigning": true,
+    "reignLabel": "0-0",
+    "ordinal": 17
+  },
+  {
+    "id": "ichinohenooshiha",
+    "name": "市辺押磐皇子",
+    "kana": "（いちのへのおしはのみこ）",
+    "gender": "male",
+    "birth": 0
+  },
+  {
+    "id": "hanzei",
+    "name": "反正天皇",
+    "gender": "male",
+    "birth": 0,
+    "death": 0,
+    "reigning": true,
+    "reignLabel": "0-0",
+    "ordinal": 18
+  },
+  {
+    "id": "ingyou",
+    "name": "允恭天皇",
+    "gender": "male",
+    "birth": 0,
+    "death": 0,
+    "reigning": true,
+    "reignLabel": "0-0",
+    "ordinal": 19
+  },
+  {
+    "id": "ankou",
+    "name": "安康天皇",
+    "gender": "male",
+    "birth": 0,
+    "death": 0,
+    "reigning": true,
+    "reignLabel": "0-0",
+    "ordinal": 20
+  },
+  {
+    "id": "yuuryaku",
+    "name": "雄略天皇",
+    "gender": "male",
+    "birth": 0,
+    "death": 0,
+    "reigning": true,
+    "reignLabel": "0-0",
+    "ordinal": 21
+  },
+  {
+    "id": "seinei",
+    "name": "清寧天皇",
+    "gender": "male",
+    "birth": 0,
+    "death": 0,
+    "reigning": true,
+    "reignLabel": "0-0",
+    "ordinal": 22
+  },
+  {
+    "id": "kenzou",
+    "name": "顕宗天皇",
+    "gender": "male",
+    "birth": 0,
+    "death": 0,
+    "reigning": true,
+    "reignLabel": "0-0",
+    "ordinal": 23
+  },
+  {
+    "id": "ninken",
+    "name": "仁賢天皇",
+    "gender": "male",
+    "birth": 0,
+    "death": 0,
+    "reigning": true,
+    "reignLabel": "0-0",
+    "ordinal": 24
+  },
+  {
+    "id": "buretsu",
+    "name": "武烈天皇",
+    "gender": "male",
+    "birth": 0,
+    "death": 0,
+    "reigning": true,
+    "reignLabel": "0-0",
+    "ordinal": 25
+  },
+  {
+    "id": "wakanukefutamata",
+    "name": "稚野毛二派皇子",
+    "kana": "わかぬけふたまたのみこ/わかぬけふたまたのおうじ）",
+    "gender": "male",
+    "birth": 0
+  },
+  {
+    "id": "oohodo",
+    "name": "意富富杼王",
+    "kana": "（おおほどのおおきみ）",
+    "gender": "male",
+    "birth": 0
+  },
+  {
+    "id": "oi",
+    "name": "乎非王",
+    "kana": "（おいのおおきみ・おいのみこ）",
+    "gender": "male",
+    "birth": 0
+  },
+  {
+    "id": "hikoushi",
+    "name": "彦主人王",
+    "kana": "（ひこうしのおう/ひこうしのおおきみ）",
+    "gender": "male",
+    "birth": 0
+  },
+  {
     "id": "keitai",
     "name": "継体天皇",
     "gender": "male",

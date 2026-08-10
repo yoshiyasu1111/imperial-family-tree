@@ -9,7 +9,81 @@ export interface GenerationRow {
 
 export const generations: GenerationRow[] = [
   {
-    groups: [{ type: "group", members: ["keitai"] }],
+    groups: [{ type: "group", members: ["jinmu"] }],
+  },
+  {
+    groups: [{ type: "group", members: ["suizei"] }],
+  },
+  {
+    groups: [{ type: "group", members: ["annei"] }],
+  },
+  {
+    groups: [{ type: "group", members: ["itoku"] }],
+  },
+  {
+    groups: [{ type: "group", members: ["kousyou"] }],
+  },
+  {
+    groups: [{ type: "group", members: ["kouan"] }],
+  },
+  {
+    groups: [{ type: "group", members: ["kourei"] }],
+  },
+  {
+    groups: [{ type: "group", members: ["kougen"] }],
+  },
+  {
+    groups: [{ type: "group", members: ["kaika"] }],
+  },
+  {
+    groups: [{ type: "group", members: ["sujin"] }],
+  },
+  {
+    groups: [{ type: "group", members: ["suinin"] }],
+  },
+  {
+    groups: [{ type: "group", members: ["keikou"] }],
+  },
+  {
+    groups: [{ type: "group", members: ["yamatotakeru", "seimu"] }],
+  },
+  {
+    groups: [{ type: "group", members: ["chuai"] }],
+  },
+  {
+    groups: [{ type: "group", members: ["oujin"] }],
+  },
+  {
+    groups: [
+      { type: "group", members: ["nintoku"] },
+      { type: "group", members: ["wakanukefutamata"] },
+    ],
+  },
+  {
+    groups: [
+      { type: "group", members: ["richu", "hanzei", "ingyou"] },
+      { type: "group", members: ["oohodo"] },
+    ],
+  },
+  {
+    groups: [
+      { type: "group", members: ["ichinohenooshiha"] },
+      { type: "group", members: ["ankou", "yuuryaku"] },
+      { type: "group", members: ["oi"] },
+    ],
+  },
+  {
+    groups: [
+      { type: "group", members: ["ninken", "kenzou"] },
+      { type: "group", members: ["seinei"] },
+      { type: "group", members: ["hikoushi"] },
+    ],
+  },
+  {
+    groups: [
+      { type: "group", members: ["buretsu"] },
+      { type: "group", members: ["keitai"] },
+    ],
   },
   {
     groups: [{ type: "group", members: ["ankan", "senka", "kinmei"] }],
@@ -266,6 +340,31 @@ export const generations: GenerationRow[] = [
 
 // 親のID（天皇個人）から子のカードへ線を引く
 export const links: { parent: string; children: string[] }[] = [
+  { parent: "p-jinmu", children: ["p-suizei"] },
+  { parent: "p-suizei", children: ["p-annei"] },
+  { parent: "p-annei", children: ["p-itoku"] },
+  { parent: "p-itoku", children: ["p-kousyou"] },
+  { parent: "p-kousyou", children: ["p-kouan"] },
+  { parent: "p-kouan", children: ["p-kourei"] },
+  { parent: "p-kourei", children: ["p-kougen"] },
+  { parent: "p-kougen", children: ["p-kaika"] },
+  { parent: "p-kaika", children: ["p-sujin"] },
+  { parent: "p-sujin", children: ["p-suinin"] },
+  { parent: "p-suinin", children: ["p-keikou"] },
+  { parent: "p-keikou", children: ["p-yamatotakeru", "p-seimu"] },
+  { parent: "p-yamatotakeru", children: ["p-chuai"] },
+  { parent: "p-chuai", children: ["p-oujin"] },
+  { parent: "p-oujin", children: ["p-nintoku", "p-wakanukefutamata"] },
+  { parent: "p-nintoku", children: ["p-richu", "p-hanzei", "p-ingyou"] },
+  { parent: "p-ingyou", children: ["p-ankou", "p-yuuryaku"] },
+  { parent: "p-yuuryaku", children: ["p-seinei"] },
+  { parent: "p-richu", children: ["p-ichinohenooshiha"] },
+  { parent: "p-ichinohenooshiha", children: ["p-ninken", "p-kenzou"] },
+  { parent: "p-ninken", children: ["p-buretsu"] },
+  { parent: "p-wakanukefutamata", children: ["p-oohodo"] },
+  { parent: "p-oohodo", children: ["p-oi"] },
+  { parent: "p-oi", children: ["p-hikoushi"] },
+  { parent: "p-hikoushi", children: ["p-keitai"] },
   { parent: "p-keitai", children: ["p-ankan", "p-senka", "p-kinmei"] },
   { parent: "p-kinmei", children: ["p-bidatsu", "p-youmei", "p-suiko", "p-susyun"] },
   { parent: "p-bidatsu", children: ["p-oshisakahikohito"] },
