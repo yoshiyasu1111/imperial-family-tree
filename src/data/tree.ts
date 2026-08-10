@@ -9,6 +9,100 @@ export interface GenerationRow {
 
 export const generations: GenerationRow[] = [
   {
+    groups: [{ type: "group", members: ["keitai"] }],
+  },
+  {
+    groups: [{ type: "group", members: ["ankan", "senka", "kinmei"] }],
+  },
+  {
+    groups: [{ type: "group", members: ["bidatsu", "youmei", "suiko", "susyun"] }],
+  },
+  {
+    groups: [{ type: "group", members: ["oshisakahikohito"] }],
+  },
+  {
+    groups: [
+      { type: "group", members: ["jomei"] },
+      { type: "group", members: ["tinunoookimi"] },
+    ],
+  },
+  {
+    groups: [
+      { type: "group", members: ["tenji"] },
+      { type: "group", members: ["tenmu"] },
+      { type: "group", members: ["kougyoku", "saimei", "koutoku"] },
+    ],
+  },
+  {
+    groups: [
+      { type: "group", members: ["koubun", "jitou", "genmei", "shikinomiko"] },
+      { type: "group", members: ["kusakabenomiko", "tonerishinnou"] }
+    ],
+  },
+  {
+    groups: [
+      { type: "group", members: ["kadononoou"] },
+      { type: "group", members: ["kounin"] },
+      { type: "group", members: ["gensyou", "monmu", "junnin"] },
+    ],
+  },
+  {
+    groups: [
+      { type: "group", members: ["kanmu"] },
+      { type: "group", members: ["syoumu"] }
+    ],
+  },
+  {
+    groups: [
+      { type: "group", members: ["heizei"] },
+      { type: "group", members: ["saga"] },
+      { type: "group", members: ["junwa"] },
+      { type: "group", members: ["kenkou", "syoutoku"] }
+    ],
+  },
+  {
+    groups: [{ type: "group", members: ["ninmyou"] }],
+  },
+  {
+    groups: [
+      { type: "group", members: ["montoku"] },
+      { type: "group", members: ["koukou"] },
+    ],
+  },
+  {
+    groups: [
+      { type: "group", members: ["seiwa"] },
+      { type: "group", members: ["uda"] },
+    ],
+  },
+  {
+    groups: [
+      { type: "group", members: ["youzei"] },
+      { type: "group", members: ["daigo"] },
+    ],
+  },
+  {
+    groups: [{ type: "group", members: ["suzaku", "murakami"] }],
+  },
+  {
+    groups: [
+      { type: "group", members: ["reizei"] },
+      { type: "group", members: ["enyu"] }
+    ],
+  },
+  {
+    groups: [
+      { type: "group", members: ["kazan", "sanjou"] },
+      { type: "group", members: ["ichijou"] },
+    ],
+  },
+  {
+    groups: [{ type: "group", members: ["goichijou", "gosuzaku"] }],
+  },
+  {
+    groups: [{ type: "group", members: ["goreizei", "gosanjou"] }],
+  },
+  {
     groups: [{ type: "group", members: ["shirakawa"] }],
   },
   {
@@ -172,6 +266,35 @@ export const generations: GenerationRow[] = [
 
 // 親のID（天皇個人）から子のカードへ線を引く
 export const links: { parent: string; children: string[] }[] = [
+  { parent: "p-keitai", children: ["p-ankan", "p-senka", "p-kinmei"] },
+  { parent: "p-kinmei", children: ["p-bidatsu", "p-youmei", "p-suiko", "p-susyun"] },
+  { parent: "p-bidatsu", children: ["p-oshisakahikohito"] },
+  { parent: "p-tinunoookimi", children: ["p-kougyoku", "p-saimei", "p-koutoku"] },
+  { parent: "p-oshisakahikohito", children: ["p-jomei", "p-tinunoookimi"] },
+  { parent: "p-tenmu", children: ["p-kusakabenomiko", "p-tonerishinnou"] },
+  { parent: "p-tonerishinnou", children: ["p-junnin"] },
+  { parent: "p-kusakabenomiko", children: ["p-gensyou", "p-monmu"] },
+  { parent: "p-monmu", children: ["p-syoumu"] },
+  { parent: "p-syoumu", children: ["p-kenkou", "p-syoutoku"] },
+  { parent: "p-jomei", children: ["p-tenji", "p-tenmu"] },
+  { parent: "p-tenji", children: ["p-jitou", "p-genmei", "p-koubun", "p-shikinomiko"] },
+  { parent: "p-koubun", children: ["p-kadononoou"] },
+  { parent: "p-shikinomiko", children: ["p-kounin"] },
+  { parent: "p-kounin", children: ["p-kanmu"] },
+  { parent: "p-kanmu", children: ["p-heizei", "p-saga", "p-junwa"] },
+  { parent: "p-saga", children: ["p-ninmyou"] },
+  { parent: "p-ninmyou", children: ["p-montoku", "p-koukou"] },
+  { parent: "p-montoku", children: ["p-seiwa"] },
+  { parent: "p-seiwa", children: ["p-youzei"] },
+  { parent: "p-koukou", children: ["p-uda"] },
+  { parent: "p-uda", children: ["p-daigo"] },
+  { parent: "p-daigo", children: ["p-suzaku", "p-murakami"] },
+  { parent: "p-reizei", children: ["p-kazan", "p-sanjou"] },
+  { parent: "p-murakami", children: ["p-reizei", "p-enyu"] },
+  { parent: "p-enyu", children: ["p-ichijou"] },
+  { parent: "p-ichijou", children: ["p-goichijou", "p-gosuzaku"] },
+  { parent: "p-gosuzaku", children: ["p-gosanjou", "p-goreizei"] },
+  { parent: "p-gosanjou", children: ["p-shirakawa"] },
   { parent: "p-shirakawa", children: ["p-horikawa"] },
   { parent: "p-horikawa", children: ["p-toba"] },
   { parent: "p-toba", children: ["p-goshirakawa", "p-sutoku", "p-konoe"] },

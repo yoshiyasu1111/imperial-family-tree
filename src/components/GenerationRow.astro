@@ -22,8 +22,8 @@ interface Props {
 const { groups, peopleById } = Astro.props;
 ---
 
-<div class="gen-row relative mb-[86px] flex items-stretch last:mb-0">
-  <div class="flex flex-1 flex-wrap justify-center gap-[110px]">
+<div class="gen-row relative mb-[86px] flex items-stretch justify-center-safe last:mb-0">
+  <div class="flex flex-nowrap justify-center-safe gap-[110px]">
     {
       groups.map((group) => (
         <div class="flex items-start gap-9">

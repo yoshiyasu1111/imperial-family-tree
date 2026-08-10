@@ -1,5 +1,560 @@
 [
   {
+    "id": "keitai",
+    "name": "継体天皇",
+    "gender": "male",
+    "birth": 450,
+    "death": 531,
+    "reigning": true,
+    "reignLabel": "507-531",
+    "ordinal": 26
+  },
+  {
+    "id": "ankan",
+    "name": "安閑天皇",
+    "gender": "male",
+    "birth": 466,
+    "death": 536,
+    "reigning": true,
+    "reignLabel": "531-536",
+    "ordinal": 27
+  },
+  {
+    "id": "senka",
+    "name": "宣化天皇",
+    "gender": "male",
+    "birth": 467,
+    "death": 539,
+    "reigning": true,
+    "reignLabel": "536-579",
+    "ordinal": 28
+  },
+  {
+    "id": "kinmei",
+    "name": "欽明天皇",
+    "gender": "male",
+    "birth": 509,
+    "death": 571,
+    "reigning": true,
+    "reignLabel": "539-571",
+    "ordinal": 29
+  },
+  {
+    "id": "bidatsu",
+    "name": "敏達天皇",
+    "gender": "male",
+    "birth": 538,
+    "death": 585,
+    "reigning": true,
+    "reignLabel": "572-585",
+    "ordinal": 30
+  },
+  {
+    "id": "youmei",
+    "name": "用明天皇",
+    "gender": "male",
+    "birth": 0,
+    "death": 587,
+    "reigning": true,
+    "reignLabel": "585-587",
+    "ordinal": 31
+  },
+  {
+    "id": "susyun",
+    "name": "崇峻天皇",
+    "gender": "male",
+    "birth": 553,
+    "death": 592,
+    "reigning": true,
+    "reignLabel": "587-592",
+    "ordinal": 32
+  },
+  {
+    "id": "suiko",
+    "name": "推古天皇",
+    "gender": "female",
+    "birth": 554,
+    "death": 628,
+    "reigning": true,
+    "reignLabel": "593-628",
+    "ordinal": 33
+  },
+  {
+    "id": "kougyoku",
+    "name": "皇極天皇",
+    "kana": "寶女王（たからのひめみこ）",
+    "gender": "female",
+    "birth": 594,
+    "death": 661,
+    "reigning": true,
+    "reignLabel": "642-645",
+    "ordinal": 35,
+    "tag": {
+      "text": "斉明天皇と同一人物"
+    }
+  },
+  {
+    "id": "koutoku",
+    "name": "孝徳天皇",
+    "kana": "軽（かる）",
+    "gender": "male",
+    "birth": 596,
+    "death": 654,
+    "reigning": true,
+    "reignLabel": "645-645",
+    "ordinal": 36
+  },
+  {
+    "id": "saimei",
+    "name": "斉明天皇",
+    "kana": "寶女王（たからのひめみこ）",
+    "gender": "female",
+    "birth": 594,
+    "death": 661,
+    "reigning": true,
+    "reignLabel": "655-661",
+    "ordinal": 37,
+    "tag": {
+      "text": "皇極天皇と同一人物"
+    }
+  },
+  {
+    "id": "tinunoookimi",
+    "name": "茅渟王",
+    "kana": "（ちぬのおおきみ）",
+    "gender": "male",
+    "birth": 0
+  },
+  {
+    "id": "oshisakahikohito",
+    "name": "押坂彦人大兄皇子",
+    "kana": "（おしさかのひこひとのおおえのみこ）",
+    "gender": "male",
+    "birth": 0
+  },
+  {
+    "id": "kadononoou",
+    "name": "葛野王",
+    "kana": "（かどののおう/かどののおおきみ）",
+    "gender": "male",
+    "birth": 669
+  },
+  {
+    "id": "gensyou",
+    "name": "元正天皇",
+    "kana": "氷高（ひだか）",
+    "gender": "female",
+    "birth": 680,
+    "death": 724,
+    "reigning": true,
+    "reignLabel": "715-724",
+    "ordinal": 44
+  },
+  {
+    "id": "syoumu",
+    "name": "聖武天皇",
+    "kana": "首（おびと）",
+    "gender": "male",
+    "birth": 701,
+    "death": 756,
+    "reigning": true,
+    "reignLabel": "724-749",
+    "ordinal": 45
+  },
+  {
+    "id": "junnin",
+    "name": "淳仁天皇",
+    "kana": "大炊（おおい）",
+    "gender": "male",
+    "birth": 733,
+    "death": 765,
+    "reigning": true,
+    "reignLabel": "758-764",
+    "ordinal": 47
+  },
+  {
+    "id": "kenkou",
+    "name": "孝謙天皇",
+    "kana": "阿倍（あべ）",
+    "gender": "female",
+    "birth": 718,
+    "death": 770,
+    "reigning": true,
+    "reignLabel": "749-758",
+    "ordinal": 46,
+    "tag": {
+      "text": "称徳天皇と同一人物"
+    }
+  },
+  {
+    "id": "syoutoku",
+    "name": "称徳天皇",
+    "kana": "阿倍（あべ）",
+    "gender": "female",
+    "birth": 718,
+    "death": 770,
+    "reigning": true,
+    "reignLabel": "764-770",
+    "ordinal": 48,
+    "tag": {
+      "text": "孝謙天皇と同一人物"
+    }
+  },
+  {
+    "id": "monmu",
+    "name": "文武天皇",
+    "kana": "珂瑠（かる）",
+    "gender": "male",
+    "birth": 683,
+    "death": 707,
+    "reigning": true,
+    "reignLabel": "687-707",
+    "ordinal": 42
+  },
+  {
+    "id": "kusakabenomiko",
+    "name": "草壁皇子",
+    "kana": "（くさかべのみこ、くさかべのおうじ）",
+    "gender": "male",
+    "birth": 662
+  },
+  {
+    "id": "tonerishinnou",
+    "name": "舎人親王",
+    "kana": "（とねりしんのう）",
+    "gender": "male",
+    "birth": 676
+  },
+  {
+    "id": "jomei",
+    "name": "舒明天皇",
+    "kana": "田村（たむら）",
+    "gender": "male",
+    "birth": 583,
+    "death": 641,
+    "reigning": true,
+    "reignLabel": "629-641",
+    "ordinal": 34
+  },
+  {
+    "id": "tenmu",
+    "name": "天武天皇",
+    "kana": "大海人（おおあま）",
+    "gender": "male",
+    "birth": 0,
+    "death": 686,
+    "reigning": true,
+    "reignLabel": "673-686",
+    "ordinal": 40
+  },
+  {
+    "id": "tenji",
+    "name": "天智天皇",
+    "kana": "中大兄皇子（なかのおおえのおうじ / なかのおおえのみこ）",
+    "gender": "male",
+    "birth": 626,
+    "death": 672,
+    "reigning": true,
+    "reignLabel": "668-672",
+    "ordinal": 38
+  },
+  {
+    "id": "jitou",
+    "name": "持統天皇",
+    "kana": "鸕野讚良（うののさらら、うののささら）",
+    "gender": "female",
+    "birth": 645,
+    "death": 703,
+    "reigning": true,
+    "reignLabel": "690-697",
+    "ordinal": 41
+  },
+  {
+    "id": "genmei",
+    "name": "元明天皇",
+    "kana": "阿閇（あべ、あえ）",
+    "gender": "female",
+    "birth": 661,
+    "death": 721,
+    "reigning": true,
+    "reignLabel": "707-715",
+    "ordinal": 43
+  },
+  {
+    "id": "koubun",
+    "name": "弘文天皇",
+    "kana": "大友（おおとも）",
+    "gender": "male",
+    "birth": 648,
+    "death": 672,
+    "reigning": true,
+    "reignLabel": "672-672",
+    "ordinal": 39
+  },
+  {
+    "id": "shikinomiko",
+    "name": "志貴皇子",
+    "kana": "（しきのみこ）",
+    "gender": "male",
+    "birth": 668,
+    "tag":{
+      "text": "今日の皇室は、志貴皇子の男系子孫にあたる。"
+    }
+  },
+  {
+    "id": "kounin",
+    "name": "光仁天皇",
+    "kana": "白壁（しらかべ）",
+    "gender": "male",
+    "birth": 709,
+    "death": 782,
+    "reigning": true,
+    "reignLabel": "770-781",
+    "ordinal": 49
+  },
+  {
+    "id": "kanmu",
+    "name": "桓武天皇",
+    "kana": "山部（やまべ）",
+    "gender": "male",
+    "birth": 737,
+    "death": 806,
+    "reigning": true,
+    "reignLabel": "781-806",
+    "ordinal": 50
+  },
+  {
+    "id": "heizei",
+    "name": "平城天皇",
+    "kana": "安殿（あて）",
+    "gender": "male",
+    "birth": 774,
+    "death": 824,
+    "reigning": true,
+    "reignLabel": "806-809",
+    "ordinal": 51
+  },
+  {
+    "id": "saga",
+    "name": "嵯峨天皇",
+    "kana": "神野（かみの）",
+    "gender": "male",
+    "birth": 786,
+    "death": 842,
+    "reigning": true,
+    "reignLabel": "809-823",
+    "ordinal": 52
+  },
+  {
+    "id": "junwa",
+    "name": "淳和天皇",
+    "kana": "大伴（おおとも）",
+    "gender": "male",
+    "birth": 786,
+    "death": 840,
+    "reigning": true,
+    "reignLabel": "823-833",
+    "ordinal": 53
+  },
+  {
+    "id": "ninmyou",
+    "name": "仁明天皇",
+    "kana": "正良（まさら）",
+    "gender": "male",
+    "birth": 810,
+    "death": 850,
+    "reigning": true,
+    "reignLabel": "833-850",
+    "ordinal": 54
+  },
+  {
+    "id": "montoku",
+    "name": "文徳天皇",
+    "kana": "道康（みちやす）",
+    "gender": "male",
+    "birth": 827,
+    "death": 858,
+    "reigning": true,
+    "reignLabel": "850-858",
+    "ordinal": 55
+  },
+  {
+    "id": "seiwa",
+    "name": "清和天皇",
+    "kana": "惟仁（これひと）",
+    "gender": "male",
+    "birth": 850,
+    "death": 881,
+    "reigning": true,
+    "reignLabel": "858-876",
+    "ordinal": 56
+  },
+  {
+    "id": "youzei",
+    "name": "陽成天皇",
+    "kana": "貞明（さだあきら）",
+    "gender": "male",
+    "birth": 869,
+    "death": 949,
+    "reigning": true,
+    "reignLabel": "876-884",
+    "ordinal": 57
+  },
+  {
+    "id": "koukou",
+    "name": "光孝天皇",
+    "kana": "時康（ときやす）",
+    "gender": "male",
+    "birth": 830,
+    "death": 887,
+    "reigning": true,
+    "reignLabel": "884-887",
+    "ordinal": 58
+  },
+  {
+    "id": "uda",
+    "name": "宇多天皇",
+    "kana": "定省（さだみ）",
+    "gender": "male",
+    "birth": 867,
+    "death": 931,
+    "reigning": true,
+    "reignLabel": "887-897",
+    "ordinal": 59
+  },
+  {
+    "id": "daigo",
+    "name": "醍醐天皇",
+    "kana": "敦仁（あつぎみ・あつひと）",
+    "gender": "male",
+    "birth": 885,
+    "death": 930,
+    "reigning": true,
+    "reignLabel": "897-930",
+    "ordinal": 60
+  },
+  {
+    "id": "suzaku",
+    "name": "朱雀天皇",
+    "kana": "寛明（ゆたあきら）",
+    "gender": "male",
+    "birth": 923,
+    "death": 952,
+    "reigning": true,
+    "reignLabel": "930-946",
+    "ordinal": 61
+  },
+  {
+    "id": "murakami",
+    "name": "村上天皇",
+    "kana": "成明（なりあきら）",
+    "gender": "male",
+    "birth": 926,
+    "death": 967,
+    "reigning": true,
+    "reignLabel": "946-967",
+    "ordinal": 62
+  },
+  {
+    "id": "reizei",
+    "name": "冷泉天皇",
+    "kana": "憲平（のりひら）",
+    "gender": "male",
+    "birth": 950,
+    "death": 1011,
+    "reigning": true,
+    "reignLabel": "967-969",
+    "ordinal": 63
+  },
+  {
+    "id": "enyu",
+    "name": "円融天皇",
+    "kana": "懐仁（やすひと）",
+    "gender": "male",
+    "birth": 959,
+    "death": 991,
+    "reigning": true,
+    "reignLabel": "969-984",
+    "ordinal": 64
+  },
+  {
+    "id": "kazan",
+    "name": "花山天皇",
+    "kana": "師貞（もろさだ）",
+    "gender": "male",
+    "birth": 968,
+    "death": 1008,
+    "reigning": true,
+    "reignLabel": "984-986",
+    "ordinal": 65
+  },
+  {
+    "id": "ichijou",
+    "name": "一条天皇",
+    "kana": "懐仁（やすひと）",
+    "gender": "male",
+    "birth": 980,
+    "death": 1011,
+    "reigning": true,
+    "reignLabel": "986-1011",
+    "ordinal": 66
+  },
+  {
+    "id": "sanjou",
+    "name": "三条天皇",
+    "kana": "居貞（おきさだ / いやさだ）",
+    "gender": "male",
+    "birth": 976,
+    "death": 1017,
+    "reigning": true,
+    "reignLabel": "1011-1016",
+    "ordinal": 67
+  },
+  {
+    "id": "goichijou",
+    "name": "後一条天皇",
+    "kana": "敦成（あつひら）",
+    "gender": "male",
+    "birth": 1008,
+    "death": 1036,
+    "reigning": true,
+    "reignLabel": "1016-1036",
+    "ordinal": 68
+  },
+  {
+    "id": "gosuzaku",
+    "name": "後朱雀天皇",
+    "kana": "敦良（あつなが）",
+    "gender": "male",
+    "birth": 1009,
+    "death": 1045,
+    "reigning": true,
+    "reignLabel": "1036-1045",
+    "ordinal": 69
+  },
+  {
+    "id": "goreizei",
+    "name": "後冷泉天皇",
+    "kana": "親仁（ちかひと）",
+    "gender": "male",
+    "birth": 1025,
+    "death": 1068,
+    "reigning": true,
+    "reignLabel": "1045-1068",
+    "ordinal": 70
+  },
+  {
+    "id": "gosanjou",
+    "name": "後三条天皇",
+    "kana": "尊仁（たかひと）",
+    "gender": "male",
+    "birth": 1034,
+    "death": 1073,
+    "reigning": true,
+    "reignLabel": "1068-1073",
+    "ordinal": 71
+  },
+  {
     "id": "shirakawa",
     "name": "白河天皇",
     "kana": "貞仁（さだひと）",
